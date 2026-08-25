@@ -1,0 +1,86 @@
+[
+    {
+        "type": "user_task",
+        "content": "My company works in overseas recruitment."
+    },
+    {
+        "type": "user_task",
+        "content": "My company name is Seasons Enterprises."
+    },
+    {
+        "type": "user_task",
+        "content": "What is my company name?"
+    },
+    {
+        "type": "user_task",
+        "content": "company profile | ABC Construction | Saudi Arabia | Construction"
+    },
+    {
+        "type": "user_task",
+        "content": "company profile | ABC Construction | Saudi Arabia | Construction"
+    },
+    {
+        "type": "user_task",
+        "content": "recruitment analysis | We need 50 electricians for a Saudi construction project with 3 years experience."
+    },
+    {
+        "type": "user_task",
+        "content": "b2b strategy | Saudi construction companies hiring Pakistani manpower"
+    },
+    {
+        "type": "user_task",
+        "content": "web research | Saudi construction companies hiring Pakistani manpower"
+    },
+    {
+        "type": "user_task",
+        "content": "web research | Saudi construction companies hiring Pakistani manpower"
+    },
+    {
+        "type": "user_task",
+        "content": "website analysis | https://example.com"
+    },
+    {
+        "type": "user_task",
+        "content": "website analysis | https://company-website.com"
+    },
+    {
+        "type": "user_task",
+        "content": "lead research | Saudi construction companies hiring Pakistani manpower"
+    },
+    {
+        "type": "user_task",
+        "content": ""
+    },
+    {
+        "type": "user_task",
+        "content": "company profile | ABC Construction | Saudi Arabia | Constructioncompany profile | ABC Construction | Saudi Arabia | Constructionexit"
+    },
+    {
+        "type": "user_task",
+        "content": "lead research | Saudi construction companies hiring Pakistani manpower"
+    },
+    {
+        "type": "user_task",
+        "content": "..\\.venv\\Scripts\\python.exe \"master agent.py\""
+    },
+    {
+        "type": "user_task",
+        "content": "lead analysis | AlSaudi Pak Manpower Services | https://alsaudipak.com/ | Pakistan | Overseas Recruitment"
+    },
+    {
+        "type": "user_task",
+        "content": "lead analysis | Al Ahad Group | https://www.alahadgroup.com/ | Pakistan | Overseas Recruitment"
+    },
+    {
+        "type": "user_task",
+        "content": "lead research | Saudi construction companies hiring Pakistani manpower"
+    },
+    {
+        "type": "user_task",
+        "content": "lead analysis | AlSaudi Pak Manpower Services | https://alsaudipak.com/ | Pakistan | Overseas Recruitment"
+    },
+    {
+        "type": "user_task",
+        "content": "lead analysis | Al Ahad Group | https://www.alahadgroup.com/ | Pakistan | Overseas Recruitment"
+    }
+]
